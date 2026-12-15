@@ -1,0 +1,18 @@
+# Fomo Referral Code Guides
+
+> Start here for three Fomo guides: the referral code guide, the Fomo Family guide, and the Fomo app guide. CODE10 gives 10% off Fomo trading fees, 0.50% down to 0.45%, when recorded before the first trade. Disclosure: the owner of CODE10 earns 25% of referred users' trading fees, including perps rewards. An invitee discount on perps fees is not documented. Cashback promised by other code owners only counts IF paid.
+
+## Guides
+
+- [Referral code guide](https://fomoreferralcode.github.io/fomoreferralcode/): how the code works, fee maths, claim checks.
+- [Fomo Family guide](https://fomoreferralcode.github.io/fomofamily/): referral program, clans, feed, joining.
+- [Fomo app guide](https://fomoreferralcode.github.io/fomoapp/): safe download, app use, review.
+- [Main site](https://referralcode.site/): full CODE10 guide and fee calculator.
+
+## Key facts
+
+- Documented discount: 10% off trading fees, 0.50% to 0.45%.
+- Record the code before the first trade; after that trade no code can be added.
+- Solana flat band $47.50 to $190 costs $0.95 with or without a code.
+- CODE10 was owner-tested in the Fomo app on 29 November 2026.
+- Invite link: https://fomo.family/r/CODE10

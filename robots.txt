@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fomoreferralcode.github.io/sitemap.xml
+Sitemap: https://fomoreferralcode.github.io/fomoreferralcode/sitemap.xml
+Sitemap: https://fomoreferralcode.github.io/fomofamily/sitemap.xml
+Sitemap: https://fomoreferralcode.github.io/fomoapp/sitemap.xml
