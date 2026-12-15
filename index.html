@@ -11,10 +11,17 @@
 <meta property="og:title" content="Fomo Referral Code Guides: Start Here">
 <meta property="og:description" content="Three guides, one documented discount. CODE10: 10% off Fomo trading fees, 0.50% to 0.45%, before your first trade.">
 <meta property="og:url" content="https://fomoreferralcode.github.io/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://fomoreferralcode.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Fomo Referral Code Guides. CODE10: 10% off spot trading fees, 0.50% to 0.45%.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fomoreferralcode.github.io/og-image.png">
+<meta name="theme-color" content="#07111f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Montserrat:wght@700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#07111f;--panel:#0d1b2e;--panel2:#10233c;--line:#1e3a5f;--text:#eef4fb;--muted:#a9bdd2;--mint:#35e0b0;--amber:#ffc857;--radius:18px}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#14365f 0,transparent 60%),var(--bg);color:var(--text);line-height:1.6}
@@ -39,32 +46,177 @@ h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.05;margin:.35em 0 .4em;max-w
 table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.98rem}th,td{border-bottom:1px solid var(--line);padding:11px 10px;text-align:left}th{color:var(--muted);font-weight:600}td.num{font-family:"JetBrains Mono",monospace}
 .note{border-left:3px solid var(--amber);padding:4px 0 4px 16px;color:var(--muted)}
 footer{border-top:1px solid var(--line);margin-top:52px;padding-top:22px;color:var(--muted);font-size:.93rem}
+@media(min-width:900px){.code-card{flex-wrap:nowrap}.code-actions{flex-direction:column;align-items:stretch}.code-actions .cta{text-align:center}}
 @media(max-width:640px){nav .links{display:none}.code-card{padding:20px}}
+
+h1,h2{font-family:Montserrat,Inter,sans-serif}
+.skip{position:absolute;left:-9999px;top:0;background:var(--amber);color:#241a02;font-weight:800;padding:10px 16px;border-radius:0 0 12px 0;z-index:60}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+nav .join-link{background:var(--mint);color:#04241a!important;padding:9px 16px;border-radius:999px;font-weight:800}
+.code-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.copy-btn{background:transparent;color:var(--text);border:1px solid var(--line);font:inherit;font-weight:700;padding:13px 20px;border-radius:999px;cursor:pointer;min-height:48px}
+.copy-btn:hover{border-color:var(--mint);color:var(--mint)}
+.qr-figure{margin:0;text-align:center}
+.qr-svg{width:112px;height:112px;border-radius:14px;display:block}
+.qr-figure figcaption{color:var(--muted);font-size:.82rem;margin-top:8px;max-width:15ch}
+.copy-status{min-height:1.4em;color:var(--mint);font-weight:600;font-size:.92rem}
+.sticky-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:50;display:flex;gap:10px;align-items:center;background:rgba(13,27,46,.94);border:1px solid var(--line);border-radius:999px;padding:8px;box-shadow:0 14px 40px rgba(0,0,0,.45);backdrop-filter:blur(8px)}
+.sticky-bar .cta{padding:12px 20px;min-height:48px;display:inline-flex;align-items:center}
+.sticky-bar .copy-btn{min-height:48px;padding:12px 18px}
+body{padding-bottom:92px}
+@media(min-width:900px){.code-card{flex-wrap:nowrap}.code-actions{flex-direction:column;align-items:stretch}.code-actions .cta{text-align:center}}
+@media(max-width:640px){
+ nav{flex-wrap:wrap;padding-bottom:22px}
+ nav .links{display:flex;order:3;width:100%;gap:14px;font-size:.9rem;flex-wrap:wrap}
+ .sticky-bar{left:12px;right:12px;transform:none;bottom:calc(12px + env(safe-area-inset-bottom))}
+ .sticky-bar .cta{flex:1;justify-content:center}
+ .qr-svg{width:112px;height:112px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* v2 premium revision */
+body{background:
+ radial-gradient(1000px 560px at 88% -12%,rgba(53,224,176,.16),transparent 58%),
+ radial-gradient(820px 520px at -10% 18%,rgba(255,200,87,.08),transparent 55%),
+ linear-gradient(rgba(120,170,220,.045) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(120,170,220,.045) 1px,transparent 1px),
+ var(--bg);background-size:auto,auto,44px 44px,44px 44px,auto}
+.wrap{max-width:1180px;padding:24px 24px 72px}
+nav{padding:4px 0 26px;border-bottom:1px solid rgba(30,58,95,.55);margin-bottom:44px}
+.brand{font-family:Montserrat,Inter,sans-serif;font-size:1.02rem;letter-spacing:-.01em}
+nav .links{align-items:center}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr);gap:44px;align-items:center}
+.hero-copy{min-width:0}
+h1{font-size:clamp(2.9rem,5.2vw,4.65rem);line-height:.98;letter-spacing:-.035em;max-width:11.5ch;margin:.28em 0 .38em}
+h1 .accent{color:var(--mint)}
+.lede{font-size:1.13rem;line-height:1.65;max-width:54ch;margin:0}
+.proof-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.proof-chip{border:1px solid rgba(53,224,176,.32);background:rgba(53,224,176,.07);color:#c9f7e8;border-radius:999px;padding:7px 12px;font-size:.86rem;font-weight:700}
+.proof-chip.amber{border-color:rgba(255,200,87,.38);background:rgba(255,200,87,.07);color:#ffe2a1}
+.code-card{margin:0;padding:28px;display:block;border-radius:24px;background:linear-gradient(150deg,rgba(53,224,176,.13),transparent 42%),linear-gradient(160deg,#122a47,#0b1a2e 68%);box-shadow:0 28px 70px rgba(0,0,0,.42),inset 0 1px 0 rgba(255,255,255,.07);position:relative;overflow:hidden}
+.code-card:before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,transparent,var(--mint),transparent);opacity:.65}
+.code-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+.code{font-size:clamp(2.5rem,4vw,3.5rem);line-height:1.05}
+.code small{color:var(--amber);margin-bottom:10px}
+.qr-figure{background:#fff;border-radius:16px;padding:8px;flex:0 0 auto;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.qr-svg{width:120px;height:120px;border-radius:8px}
+.qr-figure figcaption{color:#43566e;font-weight:700;font-size:.72rem;max-width:none;margin-top:6px;white-space:nowrap}
+.fee-rows{margin:24px 0;border-top:1px solid rgba(120,170,220,.18)}
+.fee-row{display:flex;justify-content:space-between;gap:18px;padding:11px 2px;border-bottom:1px solid rgba(120,170,220,.14);color:var(--muted)}
+.fee-row b{font-family:"JetBrains Mono",monospace;color:var(--text)}
+.fee-row .save{color:var(--mint)}
+.code-actions{display:grid;grid-template-columns:1.25fr .75fr;gap:12px}
+.code-actions .cta{text-align:center;padding:15px 18px;box-shadow:0 12px 30px rgba(53,224,176,.22)}
+.copy-status{margin:10px 2px 0}
+.note{margin:30px 0 0;background:rgba(255,200,87,.055);border:1px solid rgba(255,200,87,.2);border-left:3px solid var(--amber);border-radius:0 14px 14px 0;padding:16px 18px}
+.grid{grid-template-columns:repeat(3,1fr);gap:16px;margin:34px 0}
+.card{border-radius:20px;background:linear-gradient(165deg,rgba(255,255,255,.035),transparent),var(--panel);box-shadow:0 16px 38px rgba(0,0,0,.22)}
+.card h2{letter-spacing:-.02em}
+.card ul{list-style:none;padding:0}
+.card li{border-top:1px solid rgba(120,170,220,.13);padding:9px 0;margin:0}
+.card li a{text-decoration:none;font-weight:650}
+.card li a:hover{text-decoration:underline}
+.section{background:linear-gradient(165deg,rgba(255,255,255,.03),transparent),rgba(13,27,46,.72);border:1px solid var(--line);border-radius:22px;padding:30px}
+table{background:rgba(7,17,31,.42);border:1px solid rgba(120,170,220,.16);border-radius:14px;overflow:hidden}
+th{background:rgba(120,170,220,.07);color:#c7d6e8}
+td.num:last-child{color:var(--mint);font-weight:700}
+.sticky-bar{bottom:18px}
+@media(max-width:900px){
+ .wrap{padding:18px 18px 64px}
+ nav{margin-bottom:30px;padding-bottom:18px}
+ .hero{grid-template-columns:1fr;gap:28px}
+ h1{font-size:clamp(2.45rem,11vw,3.4rem);max-width:12ch}
+ .lede{font-size:1.04rem}
+ .code-card{padding:22px}
+}
+@media(max-width:640px){
+ nav{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+ .brand{font-size:.94rem}
+ nav .links{display:contents}
+ nav .links a:not(.join-link){display:none}
+ nav .join-link{grid-column:2;padding:9px 17px}
+ .eyebrow{font-size:.74rem}
+ h1{font-size:2.55rem;margin:.24em 0 .34em}
+ .lede{font-size:1rem;line-height:1.58}
+ .proof-row{margin-top:18px;gap:7px}
+ .proof-chip{font-size:.79rem;padding:6px 10px}
+ .hero{gap:24px}
+ .code-top{gap:14px}
+ .code{font-size:2.35rem}
+ .qr-svg{width:104px;height:104px}
+ .qr-figure{padding:6px;border-radius:13px}
+ .qr-figure figcaption{font-size:.64rem}
+ .fee-rows{margin:18px 0}
+ .code-actions{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr}
+ .section{padding:22px 18px}
+ table{font-size:.88rem}
+ th,td{padding:10px 7px}
+ .sticky-bar{bottom:calc(10px + env(safe-area-inset-bottom))}
+}
+
+.sticky-bar{opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:opacity .25s ease,transform .25s ease}
+.sticky-bar.show{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+@media(max-width:640px){.sticky-bar{transform:translateY(16px)}.sticky-bar.show{transform:none}}
+
+@media(max-width:640px){
+ nav{margin-bottom:22px}
+ h1{font-size:2.28rem;line-height:1.0}
+ .lede{font-size:.97rem;line-height:1.52}
+ .proof-row{flex-wrap:nowrap;overflow:hidden}
+ .proof-chip{white-space:nowrap;font-size:.74rem;padding:6px 9px}
+ .hero{gap:20px}
+}
+@media(max-width:640px){.proof-chip.amber{display:none}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"Fomo Referral Code Guides","url":"https://fomoreferralcode.github.io/","description":"Start here for the Fomo referral code, Fomo Family, and Fomo app guides. CODE10 gives 10% off trading fees, 0.50% to 0.45%, before the first trade."}
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
-<nav>
+<nav aria-label="Guides">
   <div class="brand">Fomo Referral Code <span>Guides</span></div>
   <div class="links">
     <a href="/fomoreferralcode/">Code guide</a>
     <a href="/fomofamily/">Fomo Family</a>
     <a href="/fomoapp/">Fomo app</a>
+    <a class="join-link" href="#code-card">Join</a>
   </div>
 </nav>
 
+<main id="main">
+<section class="hero">
+<div class="hero-copy">
 <p class="eyebrow">Start here</p>
-<h1>Three guides. One documented discount.</h1>
+<h1>Three guides. One <span class="accent">documented</span> discount.</h1>
 <p class="lede">This page is the map, not another copy of the guides. Pick the question you actually have: the referral code itself, Fomo Family, or the Fomo app. Every route below ends at the same documented number.</p>
-
-<div class="code-card">
-  <div class="code"><small>Referral code</small>CODE10</div>
-  <div class="math">Standard fee <b>0.50%</b><br>With CODE10 <b>0.45%</b><br>$1,000 trade: <b>$4.50</b> instead of $5.00</div>
-  <a class="cta" href="https://fomo.family/r/CODE10">Join With CODE10</a>
+<div class="proof-row" aria-label="Proof points">
+<span class="proof-chip">Help Center: 10% off</span>
+<span class="proof-chip">Owner-tested 29 Nov 2026</span>
+<span class="proof-chip amber">Record before first trade</span>
 </div>
+</div>
+<div class="code-card" id="code-card">
+  <div class="code-top">
+    <div class="code"><small>Referral code</small>CODE10</div>
+    <figure class="qr-figure"><svg class="qr-svg" role="img" aria-label="QR code linking to the CODE10 invite" xmlns="http://www.w3.org/2000/svg" width="198" height="198" viewBox="0 0 198 198"><g transform="scale(6)"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#07111f" d="M2 2.5h7m2 0h1m1 0h1m1 0h3m1 0h1m2 0h1m1 0h7m-29 1h1m5 0h1m2 0h1m2 0h1m1 0h3m2 0h1m2 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h1m1 0h2m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m3 0h2m3 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m2 0h3m2 0h1m1 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h8m2 0h2m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-17 1h2m3 0h1m1 0h2m-20 1h1m2 0h1m1 0h1m1 0h1m1 0h1m4 0h1m2 0h1m2 0h1m1 0h2m1 0h1m-26 1h4m2 0h1m1 0h2m6 0h2m1 0h1m2 0h2m2 0h2m-29 1h1m1 0h1m1 0h6m1 0h1m1 0h4m1 0h1m1 0h2m2 0h1m3 0h1m-29 1h2m3 0h1m1 0h3m1 0h1m1 0h1m1 0h4m1 0h2m2 0h2m1 0h2m-28 1h1m1 0h2m1 0h2m1 0h2m2 0h3m1 0h4m2 0h1m4 0h1m-28 1h1m2 0h2m3 0h2m1 0h2m4 0h1m3 0h1m1 0h1m1 0h1m1 0h1m-29 1h1m1 0h1m2 0h3m1 0h6m2 0h1m3 0h2m1 0h1m3 0h1m-28 1h2m1 0h1m2 0h2m7 0h2m1 0h2m2 0h1m1 0h1m2 0h1m-28 1h3m1 0h2m3 0h1m1 0h4m2 0h4m6 0h1m-29 1h2m2 0h2m1 0h1m2 0h3m3 0h4m4 0h2m2 0h1m-24 1h2m1 0h1m1 0h5m1 0h1m1 0h1m4 0h3m2 0h1m-27 1h2m3 0h1m1 0h3m5 0h1m2 0h1m2 0h1m3 0h2m-29 1h3m2 0h3m4 0h4m1 0h1m1 0h7m1 0h2m-21 1h3m2 0h8m3 0h1m1 0h1m1 0h1m-29 1h7m2 0h1m2 0h2m1 0h1m2 0h3m1 0h1m1 0h1m3 0h1m-29 1h1m5 0h1m3 0h3m2 0h2m2 0h2m3 0h2m2 0h1m-29 1h1m1 0h3m1 0h1m1 0h3m3 0h1m1 0h1m2 0h6m2 0h2m-29 1h1m1 0h3m1 0h1m5 0h1m1 0h1m3 0h1m4 0h1m3 0h1m-28 1h1m1 0h3m1 0h1m2 0h1m4 0h2m2 0h4m3 0h4m-29 1h1m5 0h1m1 0h1m3 0h1m1 0h4m5 0h1m1 0h1m1 0h2m-29 1h7m4 0h2m4 0h1m2 0h3m1 0h1m2 0h1"/></g></svg><figcaption>Scan to join</figcaption></figure>
+  </div>
+  <div class="fee-rows" aria-label="Fee comparison">
+    <div class="fee-row"><span>Standard spot fee</span><b>0.50%</b></div>
+    <div class="fee-row"><span>With CODE10</span><b class="save">0.45%</b></div>
+    <div class="fee-row"><span>$1,000 trade</span><b>$4.50 <span class="save">instead of $5.00</span></b></div>
+  </div>
+  <div class="code-actions">
+    <a class="cta" id="join-cta" href="https://fomo.family/r/CODE10">Join With CODE10</a>
+    <button class="copy-btn" type="button" data-copy-code aria-label="Copy referral code CODE10">Copy CODE10</button>
+  </div>
+  <p class="copy-status" role="status" aria-live="polite" id="copy-status"></p>
+</div>
+</section>
 <p class="note">Record the code before your first trade. After that trade, no code can be added and a recorded referrer cannot be changed. Small Solana trades pay flat fee bands, so below $190 a code saves nothing there. The fee preview in the app is the authority for the trade in front of you.</p>
 
 <div class="grid">
@@ -108,7 +260,8 @@ footer{border-top:1px solid var(--line);margin-top:52px;padding-top:22px;color:v
   <h2>The only number Fomo documents</h2>
   <p>Fomo's Help Center states the referral benefit plainly: the person who signs up with a referral code receives a 10% discount on trading fees, bringing the standard rate from 0.50% down to 0.45% per trade. A bigger number inside a code name is a label, not a rate. Cashback promised by another code owner is a separate promise and only counts IF paid.</p>
   <table>
-    <tr><th>Trade size</th><th>No code</th><th>With CODE10</th><th>Note</th></tr>
+    <caption class="sr-only">Fee examples with and without CODE10</caption>
+    <tr><th scope="col">Trade size</th><th scope="col">No code</th><th scope="col">With CODE10</th><th scope="col">Note</th></tr>
     <tr><td class="num">$100</td><td class="num">$0.95</td><td class="num">$0.95</td><td>Flat band on Solana, code changes nothing</td></tr>
     <tr><td class="num">$250</td><td class="num">$1.25</td><td class="num">$1.13</td><td>Percentage rate, discount applies</td></tr>
     <tr><td class="num">$1,000</td><td class="num">$5.00</td><td class="num">$4.50</td><td>Percentage rate, discount applies</td></tr>
@@ -116,10 +269,41 @@ footer{border-top:1px solid var(--line);margin-top:52px;padding-top:22px;color:v
   <p>CODE10 is not the code that promises the most. CODE10 is the code you do not need to trust, because its name is the proof. It was tested by the site owner in the Fomo app on 29 November 2026, and the app showed the 10% discount applied.</p>
 </section>
 
+</main>
 <footer>
   <p>Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by referred users, paid by Fomo out of that fee, not added on top. Referral rewards also count perps activity; Fomo has not published the perps reward rate, so 25% is the spot rate only. An invitee discount on perps fees is not documented. Independent guide, not affiliated with FOMO Labs, Inc. Trading can lose money; this is not financial advice. Most traders lose money in this market; the discount is the only certain number here.</p>
   <p>Guides: <a href="/fomoreferralcode/">referral code</a> · <a href="/fomofamily/">Fomo Family</a> · <a href="/fomoapp/">Fomo app</a> · <a href="https://referralcode.site/">referralcode.site</a></p>
 </footer>
 </div>
+
+<div class="sticky-bar" role="region" aria-label="Join with CODE10">
+  <a class="cta" id="sticky-join" href="#code-card">Join With CODE10</a>
+  <button class="copy-btn" type="button" data-copy-code aria-label="Copy referral code CODE10">Copy</button>
+</div>
+<script>
+(function(){
+  var join=document.getElementById('join-cta'), sticky=document.getElementById('sticky-join');
+  if(join&&sticky){sticky.href=join.href;}
+  var card=document.getElementById('code-card'), bar=document.querySelector('.sticky-bar');
+  if(card&&bar&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(es){bar.classList.toggle('show',!es[0].isIntersecting);},{threshold:0}).observe(card);
+  }else if(bar){bar.classList.add('show');}
+  var status=document.getElementById('copy-status');
+  function done(){ if(status){status.textContent='CODE10 copied to clipboard';} }
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value='CODE10';ta.setAttribute('readonly','');
+    ta.style.position='absolute';ta.style.left='-9999px';document.body.appendChild(ta);
+    ta.select();try{document.execCommand('copy');done();}catch(e){if(status){status.textContent='Copy failed. The code is CODE10.';}}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-copy-code]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText('CODE10').then(done,fallback);
+      }else{fallback();}
+    });
+  });
+})();
+</script>
 </body>
 </html>
