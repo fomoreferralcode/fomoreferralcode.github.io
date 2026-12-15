@@ -1,65 +1,86 @@
-# Root user site package: fomoreferralcode.github.io
+# Fomo Referral Code Guides: Start Here (CODE10)
 
-Prepared locally 16 December 2026. Not pushed. No repo created yet.
-Purpose: fix the discovery gap found in the 16 Dec audit. The three
-project sites (hub, family, app) have no root user site, so
-`https://fomoreferralcode.github.io/` and `/robots.txt` return 404 and
-crawlers never see a root robots file or its Sitemap lines.
+**This is the start page for three independent guides to Fomo, the social
+crypto trading app from FOMO Labs Inc. Referral code CODE10 gives 10% off
+Fomo spot trading fees, from 0.50% to 0.45% per trade, when it is recorded
+before your first trade.**
 
-## Contents
+Live site: https://fomoreferralcode.github.io/
 
-- `index.html` — premium start-here map page, unique intent (chooser
-  across the three guides, not a copy of hub or main site), doors to
-  hub/family/app plus money pages Google has not discovered yet
-  (code-not-working, app-download), invite link exactly once,
-  disclosure including perps rewards.
-- `robots.txt` — root robots with four Sitemap lines: root sitemap
-  plus hub, family, and app sitemaps.
-- `sitemap.xml` — root sitemap with the single root URL, honest
-  lastmod. Update the date only when the root page really changes.
-- `llms.txt` — machine-readable summary with the canonical facts.
-- `404.html` — branded not-found page linking back to the guides.
+Join with CODE10: https://fomo.family/r/CODE10
 
-## Steps for the user (in order)
+Disclosure: the owner of CODE10 earns 25% of the spot trading fees paid by
+referred users, paid by Fomo out of that fee, not added on top. Referral
+rewards also count perps activity; Fomo has not published the perps reward
+rate, so 25% is the spot rate only. An invitee discount on perps fees is
+not documented. Independent guide, not affiliated with FOMO Labs, Inc.
+Trading can lose money; this is not financial advice.
 
-1. Create the repository on GitHub, signed in as `fomoreferralcode`:
-   - Repository name exactly: `fomoreferralcode.github.io`
-   - Visibility: Public
-   - Do not initialise with a README, .gitignore, or licence. The
-     package files become the first commit, so an initialised repo
-     only creates a merge step.
-   - The name must match the username exactly. Any other name makes
-     another project subpath, not the root user site.
-2. Tell Muse the repo exists. Muse then asks for fresh approval to
-   push this package, pushes it, and verifies live:
-   - `https://fomoreferralcode.github.io/` returns 200
-   - `/robots.txt` returns 200 with the four Sitemap lines
-   - `/sitemap.xml` and `/llms.txt` return 200
-   - hub, family, and app URLs still return 200 unchanged
-3. Enable GitHub Pages if it is not already on: repo Settings, Pages,
-   source branch `main`, folder `/ (root)`. A correctly named public
-   user-site repo usually publishes automatically after the first push.
-4. After the root is live, in Google Search Console signed in as the
-   property owner account:
-   - Add a URL-prefix property for `https://fomoreferralcode.github.io/`
-   - Verify ownership (HTML file method: Muse prepares the file,
-     user approves the push, then click Verify). Do not delete the
-     verification file afterwards while the property is in use.
-   - Submit `sitemap.xml` in the root property.
-   - Keep the three existing subpath properties. They stay useful for
-     per-guide reporting; the root property adds the missing
-     discovery path.
-5. Measure after 7 and 14 days: root property discovered URLs,
-   whether the three project sitemaps move from Couldn't fetch to
-   Success, and whether unknown money pages get discovered. Do not
-   resubmit sitemaps daily; one submission plus the root robots
-   lines is the mechanism.
+## The three guides
 
-## Guardrails
+| Guide | What it answers |
+|---|---|
+| [Referral code guide](https://fomoreferralcode.github.io/fomoreferralcode/) | How the code works, how to enter it, what it saves, and how to check a claim before you deposit. Includes the fee table, a 117-code registry, and open data (CSV and JSON). |
+| [Fomo Family guide](https://fomoreferralcode.github.io/fomofamily/) | What "Fomo Family" means, the referral program, clans, the feed, and how joining actually works. |
+| [Fomo app guide](https://fomoreferralcode.github.io/fomoapp/) | How to download the app safely from the official stores, how to use it, and why there is no official APK or desktop app. |
 
-- Fresh user approval before the push, same as every push.
-- This repo is separate from the three project repos. Pushing here
-  must not touch hub, family, app, or referralcode.site.
-- One P-number is assigned only after the root is verified live,
-  then register first and both inventories the same day.
-- No private referral counts or earnings anywhere in this package.
+The main site, with the full fee calculator and comparisons in six
+languages, is [referralcode.site](https://referralcode.site/).
+
+## The documented number
+
+Fomo's Help Center states the referral benefit plainly: a person who signs
+up with a referral code receives a 10% discount on trading fees, bringing
+the standard spot rate from 0.50% down to 0.45% per trade. Every valid
+code gives the same 10%. A bigger number inside a code name is a label,
+not a rate, and cashback promised by another code owner is a separate
+promise that only counts if it is actually paid.
+
+Record the code before your first trade. After that trade, no code can be
+added and a recorded referrer cannot be changed. Small Solana trades pay
+flat fee bands, so below $190 a code saves nothing there; the fee preview
+in the app is the authority for the trade in front of you.
+
+CODE10 was tested by the site owner in the Fomo app on 29 November 2026,
+and the app showed the 10% discount applied.
+
+## About this repository
+
+This repository holds the start page above plus the site files for the
+whole `fomoreferralcode.github.io` host:
+
+- `index.html`: the start page that routes readers to the three guides.
+- `robots.txt`: crawler rules for the host, pointing at the sitemap.
+- `sitemap.xml`: the sitemap index for the host; it lists the start page
+  sitemap and the three guide sitemaps.
+- `sitemap-pages.xml`: the start page URL on its own.
+- `llms.txt`: a short machine-readable summary of the same facts.
+- `404.html`: the not-found page, linking back to the guides.
+
+Each guide lives in its own repository under the same account:
+`fomoreferralcode` (referral code guide), `fomofamily`, and `fomoapp`.
+Ownership of this host is verified in Google Search Console, and the
+sitemap index is submitted there.
+
+Fee facts were checked against the Fomo Help Center on 6 December 2026;
+the code registry in the referral code guide was checked 1 to 8 December
+2026. This README was last updated on 16 December 2026.
+
+## Sources
+
+- Fomo Help Center 15171268: How referral codes and fee discounts work -
+  https://help.fomo.family/en/articles/15171268-how-referral-codes-and-fee-discounts-work
+- Fomo Help Center 14436214: Trading fees on Fomo -
+  https://help.fomo.family/en/articles/14436214-trading-fees-on-fomo
+- Fomo Help Center 14436558: Supported blockchains -
+  https://help.fomo.family/en/articles/14436558-supported-chains
+- Fomo Help Center 15453645: Perps trading fees -
+  https://help.fomo.family/en/articles/15453645-perps-trading-fees
+- Main site: https://referralcode.site/
+
+## License
+
+Site content: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Code: MIT. Full texts: [LICENSE](LICENSE) (CC BY 4.0) and
+[LICENSE-CODE](LICENSE-CODE) (MIT). Referral counts and earnings are
+private and are never published here.

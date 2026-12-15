@@ -1,7 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://fomoreferralcode.github.io/</loc>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://fomoreferralcode.github.io/sitemap-pages.xml</loc>
     <lastmod>2026-12-16</lastmod>
-  </url>
-</urlset>
+  </sitemap>
+  <sitemap>
+    <loc>https://fomoreferralcode.github.io/fomoreferralcode/sitemap.xml</loc>
+    <lastmod>2026-12-16</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://fomoreferralcode.github.io/fomofamily/sitemap.xml</loc>
+    <lastmod>2026-12-16</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://fomoreferralcode.github.io/fomoapp/sitemap.xml</loc>
+    <lastmod>2026-12-16</lastmod>
+  </sitemap>
+</sitemapindex>
